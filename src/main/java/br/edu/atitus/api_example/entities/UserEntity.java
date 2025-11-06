@@ -1,11 +1,14 @@
 package br.edu.atitus.api_example.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+
 import java.util.UUID;
 
-public class userEntiti {
+public class UserEntity {
     private UUID id;
     private String name;
     private String email;
+    @JsonIgnore //para nao dar retorno da senha do usuario
     private String password;
     private  TypeUser type;
 
